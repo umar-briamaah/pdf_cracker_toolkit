@@ -54,7 +54,7 @@ unlocked.pdf
 *.session
 *.restore
 
-# Large wordlists (optional - uncomment if you don't want to include them)
-# rockyou.txt
-# rockyou_filtered.txt
-# rockyou_priority.txt
+# Large wordlists (excluded due to GitHub file size limits)
+rockyou.txt
+rockyou_filtered.txt
+rockyou_priority.txt
